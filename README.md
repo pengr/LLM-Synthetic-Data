@@ -457,6 +457,7 @@ Entries marked with 🔥 are those we highly recommend.
 - [DS2-ABSA: Dual-Stream Data Synthesis with Label Refinement for Few-Shot Aspect-Based Sentiment Analysis](https://arxiv.org/abs/2412.14849) *Hongling Xu, Yice Zhang, Qianlong Wang, Ruifeng Xu.* ACL 2025.
 
 ### **6.16 Logic Reasoning**
+- [Scaling the Scaling Logic: Agentic Meta-Synthesis of Logic Reasoning](https://proceedings.mlr.press/v306/liu26ew.html) *Bowen Liu, Zhi Wu, Runquan Xie, Zhanhui Kang, Jia Li.* ICML 2026. [Code](https://github.com/AdAstraAbyssoque/Scaling-the-Scaling-Logic)
 - [Enhancing Reasoning Capabilities of LLMs via Principled Synthetic Logic Corpus](https://arxiv.org/abs/2411.12498) *Terufumi Morishita, Gaku Morio, Atsuki Yamaguchi, Yasuhiro Sogawa.* NeurIPS 2024
 - [LogicPro: Improving Complex Logical Reasoning via Program-Guided Learning](https://arxiv.org/abs/2409.12929) *Jin Jiang, Yuchen Yan, Yang Liu, Jianing Wang, Shuai Peng, Xunliang Cai, Yixin Cao, Mengdi Zhang, Liangcai Gao.* ACL 2025
 
